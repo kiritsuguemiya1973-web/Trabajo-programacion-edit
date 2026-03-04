@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagina</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #6F81E9, #A5B4FC);
+        color: #532A22;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    .contenedor {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 30px;
+        padding-bottom: 30px;
+    }
+	
+    .card {
+        width: 150px;
+        border-radius: 75px;
+        overflow: hidden;
+        text-decoration: none;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-align: center;
+        padding-bottom: 15px;
+    }
+
+    .card:nth-child(1) { background: #FF6B6B; }
+    .card:nth-child(2) { background: #4ECDC4; }
+    .card:nth-child(3) { background: #FFD93D; }
+    .card:nth-child(4) { background: #6C5CE7; }
+    .card:nth-child(5) { background: #FF9F1C; }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    }
+
+    .sub-caja {
+        margin: 20%; 
+    }
+    .sub-caja img {
+        width: 100%;
+        display: block;
+        border-radius: 70px;
+    }
+.card:nth-child(1) .sub-caja { background: #FFB3B3; }
+.card:nth-child(2) .sub-caja { background: #A0E7E5; }
+.card:nth-child(3) .sub-caja { background: #FFF3B0; }
+.card:nth-child(4) .sub-caja { background: #CDB4DB; }
+.card:nth-child(5) .sub-caja { background: #FFD6A5; }
+
+.sub-caja {
+    margin: 20%;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+    .card p {
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        color: white;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        font-size: 0.9rem;
+        opacity: 0.8;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>🗿 MI PROYECTO WEB</h1>
+
+<div class="contenedor">
+
+    <a href="https://neal.fun/" target="_blank" class="card">
+        <div class="sub-caja">
+            <img src="imagen1.jpg" alt="Neal fun">
+        </div>
+        <p>Neal FUN</p>
+    </a>
+
+    <a href="https://pointerpointer.com/" target="_blank" class="card">
+        <div class="sub-caja">
+            <img src="imagen2.jpg" alt="Pointer">
+        </div>
+        <p>Pointer point</p>
+    </a>
+
+    <a href="https://hackertyper.net/" target="_blank" class="card">
+        <div class="sub-caja">
+            <img src="imagen3.jpg" alt="Hacker Typer">
+        </div>
+        <p>Hacker typer</p>
+    </a>
+
+    <a href="https://www.koalastothemax.com/" target="_blank" class="card">
+        <div class="sub-caja">
+            <img src="imagen4.jpg" alt="Koala">
+        </div>
+        <p>Koala</p>
+    </a>
+
+    <a href="https://kiritsuguemiya1973-web.github.io/hoja-de-vida/" target="_blank" class="card">
+        <div class="sub-caja">
+            <img src="imagen5.jpg" alt="Hoja de Vida">
+        </div>
+        <p>Hoja de Vida</p>
+    </a>
+
+</div>
+
+<footer>
+   GRACIAS POR VISITAR ESTA PAGINA <br>
+   (Ten un buen dia)
+</footer>
+
+</body>
+</html>
